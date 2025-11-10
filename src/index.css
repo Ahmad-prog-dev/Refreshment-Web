@@ -1,0 +1,9 @@
+@import "tailwindcss";
+.slide h2{
+    font-size: clamp(2.5rem, 8vw, 4.375rem);
+    font-family: 'Brush Script MT';
+    margin-bottom: 1rem;
+}
+.logo{
+    font-family: 'Brush Script MT';
+}
